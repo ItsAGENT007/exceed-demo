@@ -1,0 +1,507 @@
+[
+    {
+        "id": "69fc7cbe3c6a7",
+        "ign": "Chyl",
+        "real_name": "",
+        "job": "commander",
+        "country": "ID",
+        "bio": "i ge el",
+        "photo": "assets\/uploads\/players\/player_69fd5f4b2bcbc.png",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [
+            {
+                "title": "3rd - [ ID ] Delta Force National Champhionship",
+                "year": "2026"
+            }
+        ],
+        "order": 0,
+        "division": "warfare"
+    },
+    {
+        "id": "69fc7d220dc1e",
+        "ign": "Tmago",
+        "real_name": "",
+        "job": "player",
+        "country": "ID",
+        "bio": "boren",
+        "photo": "assets\/uploads\/players\/player_69fd5e22e6727.png",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [
+            {
+                "title": "3rd - [ ID ] Delta Force National Champhionship",
+                "year": "2026"
+            }
+        ],
+        "order": 1,
+        "division": "warfare"
+    },
+    {
+        "id": "69fc7d4403bb8",
+        "ign": "Neliel",
+        "real_name": "",
+        "job": "player",
+        "country": "ID",
+        "bio": "pejuliar",
+        "photo": "assets\/uploads\/players\/player_69fd5e7c9ac95.png",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [
+            {
+                "title": "3rd - [ ID ] Delta Force National Champhionship",
+                "year": "2026"
+            }
+        ],
+        "order": 2,
+        "division": "warfare"
+    },
+    {
+        "id": "69fc7d9019014",
+        "ign": "Sctrl",
+        "real_name": "SEKROTOL",
+        "job": "squad_leader",
+        "country": "ID",
+        "bio": "",
+        "photo": "assets\/uploads\/players\/player_69fd8ca064e11.png",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [
+            {
+                "title": "3rd - [ ID ] Delta Force National Champhionship",
+                "year": "2026"
+            },
+            {
+                "title": "3rd - [ ID ] Havoc Survival",
+                "year": "2025"
+            }
+        ],
+        "order": 3,
+        "division": "warfare"
+    },
+    {
+        "id": "69fc7da9ca01f",
+        "ign": "eJuice",
+        "real_name": "",
+        "job": "player",
+        "country": "ID",
+        "bio": "ejus",
+        "photo": "assets\/uploads\/players\/player_69fd5e37ab82f.png",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [
+            {
+                "title": "3rd - [ ID ] Delta Force National Champhionship",
+                "year": "2026"
+            },
+            {
+                "title": "3rd - [ ID ] Havoc Survival",
+                "year": "2025"
+            }
+        ],
+        "order": 4,
+        "division": "warfare"
+    },
+    {
+        "id": "69fc7db7e28ee",
+        "ign": "Babol",
+        "real_name": "",
+        "job": "player",
+        "country": "ID",
+        "bio": "tukang ngocok",
+        "photo": "assets\/uploads\/players\/player_69fd5edf2a997.png",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [
+            {
+                "title": "3rd - [ ID ] Delta Force National Champhionship",
+                "year": "2026"
+            }
+        ],
+        "order": 5,
+        "division": "warfare"
+    },
+    {
+        "id": "69fc7dc755b94",
+        "ign": "B4ngke",
+        "real_name": "",
+        "job": "player",
+        "country": "ID",
+        "bio": "rayap besi",
+        "photo": "assets\/uploads\/players\/player_69fd5ee4efa96.png",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [
+            {
+                "title": "3rd - [ ID ] Delta Force National Champhionship",
+                "year": "2026"
+            }
+        ],
+        "order": 6,
+        "division": "warfare"
+    },
+    {
+        "id": "69fc7e15259b2",
+        "ign": "Dopper",
+        "real_name": "",
+        "job": "player",
+        "country": "ID",
+        "bio": "apa coba",
+        "photo": "assets\/uploads\/players\/player_69fd5f349a8cf.png",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [
+            {
+                "title": "3rd - [ ID ] Delta Force National Champhionship",
+                "year": "2026"
+            }
+        ],
+        "order": 7,
+        "division": "warfare"
+    },
+    {
+        "id": "69fc7e4277fad",
+        "ign": "Osiris",
+        "real_name": "jupen",
+        "job": "squad_leader",
+        "country": "ID",
+        "bio": "boren",
+        "photo": "assets\/uploads\/players\/player_69fd5eeba3f87.png",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [
+            {
+                "title": "3rd - [ ID ] Delta Force National Champhionship",
+                "year": "2026"
+            }
+        ],
+        "order": 8,
+        "division": "warfare"
+    },
+    {
+        "id": "69fc7e517840f",
+        "ign": "Bunny",
+        "real_name": "",
+        "job": "player",
+        "country": "ID",
+        "bio": "",
+        "photo": "assets\/uploads\/players\/player_69fd5eefdad4a.png",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [
+            {
+                "title": "3rd - [ ID ] Delta Force National Champhionship",
+                "year": "2026"
+            }
+        ],
+        "order": 9,
+        "division": "warfare"
+    },
+    {
+        "id": "69fc7e672bcfc",
+        "ign": "Agent",
+        "real_name": "Ageng",
+        "job": "squad_leader",
+        "country": "ID",
+        "bio": "paling keren",
+        "photo": "assets\/uploads\/players\/player_69fd5ef43eeef.png",
+        "social_instagram": "https:\/\/instagram.com\/agentmakro",
+        "social_twitter": "",
+        "social_tiktok": "https:\/\/tiktok.com\/@agentmakro",
+        "social_twitch": "",
+        "achievements": [
+            {
+                "title": "3rd - [ ID ] Delta Force National Champhionship",
+                "year": "2026"
+            }
+        ],
+        "order": 10,
+        "division": "warfare"
+    },
+    {
+        "id": "69fcbb4546858",
+        "ign": "GONDRONG RAMPOK",
+        "real_name": "Yorse",
+        "job": "player",
+        "country": "ID",
+        "bio": "gatau",
+        "photo": "assets\/uploads\/players\/player_69fcbf241f99e.png",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [
+            {
+                "title": "gamau tau",
+                "year": ""
+            }
+        ],
+        "order": 11,
+        "division": "warfare"
+    },
+    {
+        "id": "69fd5d7e9b659",
+        "ign": "Matsu",
+        "real_name": "",
+        "job": "player",
+        "division": "warfare",
+        "country": "ID",
+        "bio": "",
+        "photo": "assets\/uploads\/players\/player_69fd5d7e9b20a.png",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [],
+        "order": 12
+    },
+    {
+        "id": "69fd6045771b4",
+        "ign": "Daryl",
+        "real_name": "nadhiem makarim",
+        "job": "player",
+        "division": "warfare",
+        "country": "ID",
+        "bio": "",
+        "photo": "assets\/uploads\/players\/player_69fd60855e648.png",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [],
+        "order": 13
+    },
+    {
+        "id": "69fc7d09c41f5",
+        "ign": "Sinsynth",
+        "real_name": "",
+        "job": "player",
+        "country": "ID",
+        "bio": "gatau awokwaok",
+        "photo": "",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [],
+        "order": 14
+    },
+    {
+        "id": "69fc7df5bc50b",
+        "ign": "Caelith",
+        "real_name": "Citer",
+        "job": "squad_leader",
+        "country": "ID",
+        "bio": "citer",
+        "photo": "",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [
+            {
+                "title": "3rd - [ ID ] Delta Force National Champhionship",
+                "year": "2026"
+            }
+        ],
+        "order": 15
+    },
+    {
+        "id": "69fc7e072fb04",
+        "ign": "Morzz",
+        "real_name": "",
+        "job": "player",
+        "country": "ID",
+        "bio": "editor handal",
+        "photo": "",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [],
+        "order": 16
+    },
+    {
+        "id": "69fc7e302cf3d",
+        "ign": "Everdeen",
+        "real_name": "eberdin",
+        "job": "player",
+        "country": "ID",
+        "bio": "",
+        "photo": "",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [],
+        "order": 17
+    },
+    {
+        "id": "69fd7355d9e58",
+        "ign": "Tawannn",
+        "real_name": "",
+        "job": "player",
+        "division": "operation",
+        "country": "ID",
+        "bio": "",
+        "photo": "",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [],
+        "order": 18
+    },
+    {
+        "id": "69fcbb31bb953",
+        "ign": "Dobby",
+        "real_name": "",
+        "job": "player",
+        "country": "ID",
+        "bio": "",
+        "photo": "",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [],
+        "order": 19
+    },
+    {
+        "id": "69fcc0fdec4bc",
+        "ign": "Naaath",
+        "real_name": "",
+        "job": "player",
+        "country": "ID",
+        "bio": "kepo",
+        "photo": "",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [
+            {
+                "title": "banget",
+                "year": ""
+            }
+        ],
+        "order": 20,
+        "division": "warfare"
+    },
+    {
+        "id": "69fd8de341aed",
+        "ign": "MrVals",
+        "real_name": "",
+        "job": "player",
+        "division": "operation",
+        "country": "ID",
+        "bio": "",
+        "photo": "",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [],
+        "order": 21
+    },
+    {
+        "id": "69fd8dea6c435",
+        "ign": "uhuh",
+        "real_name": "",
+        "job": "player",
+        "division": "operation",
+        "country": "ID",
+        "bio": "",
+        "photo": "",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [],
+        "order": 22
+    },
+    {
+        "id": "69fd9225cf159",
+        "ign": "KyrieFlair",
+        "real_name": "",
+        "job": "analyst",
+        "division": "warfare",
+        "country": "ID",
+        "bio": "",
+        "photo": "",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [],
+        "order": 23
+    },
+    {
+        "id": "69fec35a4c3e5",
+        "ign": "Cyla",
+        "real_name": "CILA SIKOK BAGI DUO",
+        "job": "manager",
+        "division": "warfare",
+        "country": "ID",
+        "bio": "",
+        "photo": "",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [],
+        "order": 24
+    },
+    {
+        "id": "69fec3665f978",
+        "ign": "SaintsClaush",
+        "real_name": "",
+        "job": "coach",
+        "division": "warfare",
+        "country": "ID",
+        "bio": "",
+        "photo": "",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [],
+        "order": 25
+    },
+    {
+        "id": "69fec36dcf994",
+        "ign": "Julian",
+        "real_name": "",
+        "job": "manager",
+        "division": "warfare",
+        "country": "ID",
+        "bio": "",
+        "photo": "",
+        "social_instagram": "",
+        "social_twitter": "",
+        "social_tiktok": "",
+        "social_twitch": "",
+        "achievements": [],
+        "order": 26
+    }
+]
